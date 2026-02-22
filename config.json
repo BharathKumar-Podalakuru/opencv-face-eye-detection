@@ -1,0 +1,62 @@
+{
+    "detection": {
+        "method": "haar",
+        "confidence_threshold": 0.5,
+        "use_eye_tree_cascade": true,
+        "detect_landmarks": true,
+        "min_face_size": 30
+    },
+    "video": {
+        "camera_index": 0,
+        "width": 1280,
+        "height": 720,
+        "fps": 30
+    },
+    "display": {
+        "show_fps": true,
+        "show_blink_count": true,
+        "show_face_count": true,
+        "show_landmarks": true,
+        "show_confidence": true,
+        "face_box_color": [
+            255,
+            0,
+            0
+        ],
+        "eye_box_color": [
+            0,
+            255,
+            0
+        ],
+        "landmark_color": [
+            0,
+            255,
+            255
+        ],
+        "text_color": [
+            255,
+            255,
+            255
+        ],
+        "box_thickness": 2
+    },
+    "recording": {
+        "save_format": "mp4",
+        "codec": "mp4v",
+        "save_directory": "recordings"
+    },
+    "screenshot": {
+        "save_directory": "screenshots",
+        "format": "png"
+    },
+    "performance": {
+        "resize_frame": false,
+        "resize_width": 640,
+        "blur_faces": false,
+        "show_processing_time": true
+    },
+    "blink": {
+        "enabled": true,
+        "consecutive_frames": 2
+    }
+}
